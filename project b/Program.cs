@@ -96,7 +96,7 @@ namespace session5_c_
             string genreText = "Science";
             Enum.TryParse(genreText, out Genre x);
             Console.WriteLine(x);
-           #endregion
+            #endregion
             #region question9
             //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
             // attempt the conversion.Print "Unknown genre" if it fails.
@@ -143,6 +143,7 @@ namespace session5_c_
             {
                 Console.WriteLine(title);
             }
+
 
 
         }
